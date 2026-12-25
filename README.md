@@ -1,2 +1,58 @@
-# Swynex_Task_04
-Retail Profitability Analysis and Quantified Recommendation
+# SWYNEX – Data Analyst Internship
+## Task 04: Present Quantified Recommendations
+
+### 1. Project Overview
+This project analyses retail sales data to identify profitability gaps and recommend practical actions to improve profit margins.
+
+### 2. Dataset
+- Raw records: 525
+- Columns: 8
+- Final valid records: 483
+
+### 3. Data Cleaning
+- Removed 25 exact duplicate records.
+- Identified 12 invalid date values.
+- Identified 10 missing Unit Price values.
+- Standardised category names.
+- Excluded invalid and incomplete records.
+
+### 4. Key Performance Indicators
+
+| KPI | Result |
+|---|---:|
+| Net Sales | ₹699,180.00 |
+| Total Cost | ₹454,517.12 |
+| Gross Profit | ₹244,662.88 |
+| Profit Margin | 34.99% |
+
+### 5. Key Findings
+- South region has the lowest profit margin: 33.57%.
+- Office category has the lowest margin: 33.91%.
+- Accessories category margin is 34.32%.
+
+### 6. Recommendations
+1. Improve South region margin by 2 percentage points.
+2. Improve Office category margin by 1.5 percentage points.
+3. Improve Accessories category margin by 1.5 percentage points.
+
+### 7. Estimated Impact
+- South: ₹2,848.00
+- Office: ₹2,586.30
+- Accessories: ₹2,335.95
+- Total estimated additional profit: ₹7,770.25.
+
+These are illustrative estimates assuming sales volumes remain unchanged.
+
+### 8. Limitations
+- Invalid and incomplete records were excluded.
+- Estimated improvements are based on assumptions.
+- Actual results may vary.
+
+### 9. Conclusion
+The analysis identifies South, Office and Accessories as priority areas for profitability improvement.
+
+### 10. Deliverables
+- Decision Memo
+- Presentation
+- Project README / Report
+- Validation evidence and working files
