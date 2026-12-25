@@ -61,3 +61,6 @@ The analysis identifies South, Office and Accessories as priority areas for prof
 - [Decision Memo](https://docs.google.com/document/d/1k2qpXaoDvgdXcV1by5SsMog71UMNJh8ApLgSRxPFMMM/edit)
 
 - [Presentation](https://docs.google.com/presentation/d/13QuogmiUKpwkyfgapuYBcj9gQs_tESsMgTIzVy8vi_8/edit)
+- ### Validation Report
+
+[View Validation Report](https://docs.google.com/document/d/1_vVa3FXi9pk_Z2FU0l0hZcBgs9UZGWSfxbzAuQOyqgk/edit)
