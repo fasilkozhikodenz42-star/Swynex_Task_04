@@ -67,3 +67,4 @@ The analysis identifies South, Office and Accessories as priority areas for prof
 ### Validation Report
 
 - [View Validation Report (DOCX)](https://github.com/fasilkozhikodenz42-star/Swynex_Task_04/blob/main/SWYNEX_TASK_04_VALIDATION_REPORT.docx)
+- - [Working Excel Analysis](https://github.com/fasilkozhikodenz42-star/Swynex_Task_04/blob/main/SWYNEX_TASK_04_Working_Analysis.xlsx)
